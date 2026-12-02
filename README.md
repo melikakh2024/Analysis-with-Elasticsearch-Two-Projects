@@ -74,4 +74,4 @@ In this project, we utilized a text file containing URLs, titles, and content re
 README.md is IN PROGRESSING , Codes are available in github
 
 </details>
-![Underhood](./Images/1.jpg)
+
